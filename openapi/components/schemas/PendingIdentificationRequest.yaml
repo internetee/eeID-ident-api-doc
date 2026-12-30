@@ -60,17 +60,20 @@ properties:
     example: "Test Reason"
   reason_translations:
     type: object
-    description: The translations of the reason for the identification request.
+    description: "The reason in every language of the identification page (`et`, `en`, `ru`, `lv`): the translation sent for that language, otherwise `reason`. A language is left out only when it has no translation and `reason` is empty."
     properties:
-      en:
-        type: string
-        description: The translation of the reason for the identification request in English.
       et:
         type: string
-        description: The translation of the reason for the identification request in Estonian.
+        description: The reason in Estonian.
+      en:
+        type: string
+        description: The reason in English.
       ru:
         type: string
-        description: The translation of the reason for the identification request in Russian.
+        description: The reason in Russian.
+      lv:
+        type: string
+        description: The reason in Latvian.
   claims_matched:
     type:
       - boolean
