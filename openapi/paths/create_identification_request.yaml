@@ -57,7 +57,7 @@ requestBody:
             example: "Test Reason"
           reason_translations:
             type: object
-            description: "Optional translations of `reason`, keyed by language (`et`, `en`, `ru`, `lv`). Add only the languages you translate: in every other language the identification page shows `reason`. Blank values and other language keys are ignored."
+            description: "Optional translations of `reason`, keyed by language (`et`, `en`, `ru`, `lv`, `lt`). Add only the languages you translate: in every other language the identification page shows `reason`. Blank values and other language keys are ignored."
             properties:
               et:
                 type: string
@@ -71,6 +71,9 @@ requestBody:
               lv:
                 type: string
                 description: The reason in Latvian.
+              lt:
+                type: string
+                description: The reason in Lithuanian.
         required:
           - claims_required
 responses:
